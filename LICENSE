@@ -1,0 +1,27 @@
+======================
+Task Management App
+======================
+
+1. Run the app:
+   python -m src.main
+
+2. Menu Options:
+   1. Add Task
+   2. Remove Task
+   3. List Tasks
+   4. Recommend Task
+   5. Exit
+
+3. Data Storage:
+   - Tasks are stored in data/tasks.csv
+   - Format: id,description,priority
+
+4. Testing:
+   - Install dependencies: pip install -r requirements.txt
+   - Run tests: pytest tests/
+
+5. Project Structure:
+   src/        → source code
+   data/       → task CSV storage
+   docs/       → README.md
+   tests/      → test files
